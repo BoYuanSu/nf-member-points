@@ -28,7 +28,7 @@
 
 儲存後，頁面會由 GitHub Pages 提供；此儲存庫目前預期網址為：
 
-`https://boyuansu.github.io/nf-member-points/`
+`https://boyuansu.github.io/nf-member-points/index.html`
 
 ## 資料與紀錄
 
